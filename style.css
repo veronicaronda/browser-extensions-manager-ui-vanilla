@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --max-width: 1200px;
+    --font-size-base: 16px;
+    --spacing-base: 16px;
+
+    --font-family: "News Cycle", sans-serif;
+
+      /* font scale */
+    --font-size-sm: calc(var(--font-size-base)* 0.75);
+    --font-size-1: var(--font-size-base);
+    --font-size-2: calc(var(--font-size-base) * 1.25);
+    --font-size-3: calc(var(--font-size-base) * 1.25 * 1.25);
+    --font-size-4: calc(var(--font-size-base) * 1.25 * 1.25 * 1.25);
+    --font-size-5: calc(var(--font-size-base) * 1.25 * 1.25 * 1.25 * 1.25);
+    --font-size-6: calc(var(--font-size-base) * 1.25 * 1.25 * 1.25 * 1.25 * 1.25);
+
+    --font-weight-1: 400;
+    /* --font-weight-2: 500; */
+    --font-weight-3: 700;
+
+    /* spacing scale */
+    --space-1: calc(var(--spacing-base) * 0.5);
+    --space-2: calc(var(--spacing-base) * 1);
+    --space-3: calc(var(--spacing-base) * 1.5);
+    --space-4: calc(var(--spacing-base) * 2);
+    --space-5: calc(var(--spacing-base) * 2.5);
+    --space-6: calc(var(--spacing-base) * 3);
+
+    --radius: 15px;
+    --radius-1: 10px;
+    --radius-2: 25px;
+    /* Colors */
+
+    /* Neutral */
+
+    --neutral-900: hsl(227, 75%, 14%);
+    --neutral-800: hsl(226, 25%, 17%);
+    --neutral-700: hsl(225, 23%, 24%);
+    --neutral-600: hsl(226, 11%, 37%);
+    --neutral-300: hsl(0, 0%, 78%);
+    --neutral-200: hsl(217, 61%, 90%);
+    --neutral-100: hsl(0, 0%, 93%);
+    --neutral-0: hsl(200, 60%, 99%);
+
+    /*  Red */
+
+    --red-400: hsl(3, 86%, 64%);
+    --red-500: hsl(3, 71%, 56%);
+    --red-700: hsl(3, 77%, 44%);
+
+    /* Gradient */
+
+    --light-gradient: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    --dark-gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+
+body{
+    font-family: var(--font-family);
+    font-size: var(--font-size-1);
+    line-height: 1.5;
+    background: var(--dark-gradient);
+}
+
+section{
+    padding: var(--space-4) 0;
+}
+
+.container{
+    max-width: 1200px;
+    padding: 0 var(--space-4);
+    margin: 0 auto;
+}
+
+img{
+    width: 100%;
+    height: auto;
+
+}
+
+header{
+    background-color: var(--neutral-800);
+    border-radius: var(--radius);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-1) var(--space-2);
+}
+
+.header__brand, .header__theme{
+    display: flex;
+    align-items: center;
+}
+
+.btn__theme{
+    background-color: var(--neutral-600);
+    padding: var(--space-1);
+    border: transparent;
+    border-radius: var(--radius-1);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.cards__header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+h1{
+    font-size: var(--font-size-4);
+    color: var(--neutral-100);
+    font-weight: var(--font-weight-3);
+}
+
+.cards__filter{
+    display: flex;
+    gap: var(--space-1);
+}
+.filter__button{
+    background-color: var(--neutral-800);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-2);
+    border: 0.5px solid var(--neutral-0);
+    color: var(--neutral-100);
+}
